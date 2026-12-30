@@ -22,5 +22,5 @@
 - **백엔드** Java, Spring Boot, NestJS, FastAPI
 - **프론트엔드** TypeScript, React(Next.js), Vue 3
 - **데이터** PostgreSQL(pgvector), MariaDB, Redis
-- **AI** MCP, RAG
+- **AI** Marketplace, MCP, RAG
 - **운영** Linux, Docker, Nginx, GitLab CI, AWS
